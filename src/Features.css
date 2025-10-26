@@ -1,0 +1,79 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 2px;
+    height: 200px;
+    width: 25%;
+    transition: 0.3s;
+    margin-top: 30px;
+    gap: 20px;
+    box-shadow: 0 4px 8px rgba(163, 158, 158, 0.687);
+}
+
+.icon {
+    position: absolute;
+    background-color: #4285f4;
+    color: white;
+    border-radius: 50px;
+    height: 60px;
+    width: 60px;
+    top: -40px;
+    text-align: center;
+    padding: 10px;
+    font-size: 30px;
+
+
+}
+
+.heading {
+    color: black;
+    text-align: center;
+    font-size: 18px;
+}
+
+.paragraph {
+    text-align: center;
+    color: gray;
+    font-size: 15px;
+}
+
+.learn-more {
+    text-align: center;
+    font-size: 16px;
+    color: #4285f4;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 50px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #4285f4;
+}
+
+.card:hover>.icon {
+    color: #4285f4;
+    background-color: white;
+}
+
+.card:hover>.heading {
+    color: white;
+}
+
+.card:hover>.paragraph {
+    color: white;
+}
+
+.card:hover>.learn-more {
+    color: white;
+}

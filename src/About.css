@@ -1,0 +1,42 @@
+h1 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.about-main {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background-color: #f6f6f6;
+}
+
+.our-mission {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    max-width: 150px;
+    background: #4f86ff;
+    color: white;
+    border: none;
+    padding: 15px 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 5px 20px rgba(79, 134, 255, 0.3);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.about-us-image {
+    width: 40%;
+    height: auto;
+}

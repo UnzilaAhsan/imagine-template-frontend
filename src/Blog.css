@@ -1,0 +1,38 @@
+.blog-card {
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.blog-image {
+    width: 100%;
+    height: auto;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    font-size: 15px;
+}
+
+.blog-name,
+.date {
+    color: gray;
+}
+
+.news,
+.continue-reading {
+    color: cornflowerblue;
+}
+
+.desc {
+    color: gray;
+    font-size: 15px;
+}
+
+.blog-content {
+    display: flex;
+    gap: 20px;
+}
